@@ -25,6 +25,10 @@ Website: https://acctsolution.co.uk
 - [Start-Up Advice](https://acctsolution.co.uk/services/start-up-advice/): Company formation, structure advice, initial compliance
 - [Company Secretarial](https://acctsolution.co.uk/services/company-secretarial/): Confirmation statements, registered office, Companies House filings
 
+## Pricing
+
+- [Accountant fees](https://acctsolution.co.uk/pricing/): starting fees in Brighton of £30 a month (self-employed), £40 (landlords), £85 (limited company under £90,000 turnover) and £120 (£90,000 to £200,000, VAT returns included); £295 a year for a tax return only; £75 a month with Making Tax Digital for Income Tax plus a £95 one-off set-up
+
 ## Sectors Served
 
 - [Construction & Trades](https://acctsolution.co.uk/sectors/construction/): CIS, subcontractor returns, tools and equipment, VAT for builders
